@@ -1,0 +1,4 @@
+subscription_id       = "00000000-0000-0000-0000-000000000000"
+location              = "eastus"
+admin_ssh_public_key  = "ssh-ed25519 REPLACE_WITH_YOUR_PUBLIC_KEY"
+admin_ssh_cidrs       = []
